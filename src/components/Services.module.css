@@ -1,0 +1,153 @@
+.servicesSection {
+  background-color: var(--bg-light);
+  position: relative;
+}
+
+.enteteServices {
+  display: grid;
+  grid-template-columns: 1fr 1fr;
+  align-items: flex-end;
+  gap: 40px;
+  margin-bottom: 60px;
+}
+
+.descriptionIntro {
+  font-size: 16px;
+  color: var(--text-light);
+  line-height: 1.8;
+  max-width: 500px;
+}
+
+.grilleServices {
+  display: grid;
+  grid-template-columns: repeat(4, 1fr);
+  gap: 30px;
+}
+
+.carteService {
+  background-color: var(--bg-card);
+  padding: 40px 30px;
+  border-radius: 20px;
+  border: 1px solid var(--border-color);
+  box-shadow: var(--shadow-sm);
+  display: flex;
+  flex-direction: column;
+  align-items: center;
+  text-align: center;
+  transition: var(--transition-normal);
+  position: relative;
+  overflow: hidden;
+}
+
+.carteService:hover {
+  transform: translateY(-10px);
+  box-shadow: var(--shadow-lg);
+  border-color: rgba(59, 80, 223, 0.2);
+}
+
+.carteService::before {
+  content: '';
+  position: absolute;
+  top: 0;
+  left: 0;
+  width: 100%;
+  height: 4px;
+  background-color: var(--primary-color);
+  transform: scaleX(0);
+  transform-origin: left center;
+  transition: var(--transition-normal);
+}
+
+.carteService:hover::before {
+  transform: scaleX(1);
+}
+
+.iconeWrapper {
+  background-color: rgba(242, 116, 32, 0.1);
+  color: var(--secondary-color);
+  width: 70px;
+  height: 70px;
+  border-radius: 50%;
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  margin-bottom: 24px;
+  transition: var(--transition-normal);
+}
+
+.carteService:hover .iconeWrapper {
+  background-color: var(--secondary-color);
+  color: #fff;
+  transform: rotateY(180deg);
+}
+
+.titreCard {
+  font-size: 18px;
+  font-weight: 700;
+  color: var(--text-dark);
+  margin-bottom: 16px;
+}
+
+.texteCard {
+  font-size: 14px;
+  color: var(--text-light);
+  line-height: 1.6;
+  margin-bottom: 24px;
+}
+
+.plusBouton {
+  font-size: 20px;
+  color: var(--text-light);
+  font-weight: 500;
+  transition: var(--transition-fast);
+  border: 1px solid var(--border-color);
+  width: 32px;
+  height: 32px;
+  border-radius: 50%;
+  display: flex;
+  align-items: center;
+  justify-content: center;
+}
+
+.carteService:hover .plusBouton {
+  background-color: var(--primary-color);
+  color: #fff;
+  border-color: var(--primary-color);
+}
+
+@media (max-width: 1199px) {
+  .grilleServices {
+    grid-template-columns: repeat(2, 1fr);
+  }
+}
+
+@media (max-width: 991px) {
+  .enteteServices {
+    grid-template-columns: 1fr;
+    gap: 20px;
+  }
+}
+
+@media (max-width: 575px) {
+  .grilleServices {
+    grid-template-columns: 1fr;
+    gap: 20px;
+  }
+  .carteService {
+    padding: 24px 20px;
+  }
+  .iconeWrapper {
+    width: 60px;
+    height: 60px;
+    margin-bottom: 16px;
+  }
+  .titreCard {
+    font-size: 16px;
+    margin-bottom: 8px;
+  }
+  .texteCard {
+    font-size: 13px;
+    margin-bottom: 16px;
+  }
+}
+

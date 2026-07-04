@@ -1,0 +1,198 @@
+.projectsSection {
+  background-color: #fff;
+  position: relative;
+  overflow: hidden;
+}
+
+.enteteProjets {
+  display: flex;
+  justify-content: space-between;
+  align-items: flex-end;
+  margin-bottom: 40px;
+  flex-wrap: wrap;
+  gap: 20px;
+  width: 100%;
+}
+
+.filtres {
+  display: flex;
+  gap: 12px;
+  flex-wrap: wrap;
+}
+
+.boutonFiltre {
+  background: var(--bg-light);
+  color: var(--text-light);
+  border: 1px solid var(--border-color);
+  padding: 8px 20px;
+  border-radius: 30px;
+  font-weight: 600;
+  font-size: 14px;
+  transition: var(--transition-fast);
+}
+
+.boutonFiltreActif, .boutonFiltre:hover {
+  background-color: var(--primary-color);
+  color: #fff;
+  border-color: var(--primary-color);
+}
+
+/* Slider / Grid styling */
+.sliderConteneur {
+  position: relative;
+  width: 100%;
+}
+
+.grilleProjets {
+  display: grid;
+  grid-template-columns: repeat(3, 1fr);
+  gap: 30px;
+  transition: var(--transition-normal);
+}
+
+.carteProjet {
+  background-color: var(--bg-light);
+  border-radius: 20px;
+  border: 1px solid var(--border-color);
+  overflow: hidden;
+  box-shadow: var(--shadow-sm);
+  transition: var(--transition-normal);
+  display: flex;
+  flex-direction: column;
+  justify-content: space-between;
+  height: 100%;
+}
+
+.carteProjet:hover {
+  transform: translateY(-8px);
+  box-shadow: var(--shadow-md);
+  border-color: rgba(59, 80, 223, 0.2);
+}
+
+.projetCorps {
+  padding: 30px;
+}
+
+.projetCategorie {
+  display: inline-block;
+  font-size: 12px;
+  font-weight: 700;
+  color: var(--secondary-color);
+  text-transform: uppercase;
+  letter-spacing: 1px;
+  margin-bottom: 12px;
+}
+
+.projetTitre {
+  font-size: 22px;
+  font-weight: 700;
+  color: var(--text-dark);
+  margin-bottom: 16px;
+}
+
+.projetDescription {
+  font-size: 15px;
+  color: var(--text-light);
+  line-height: 1.6;
+}
+
+.projetPied {
+  background-color: var(--bg-card);
+  padding: 20px 30px;
+  border-top: 1px solid var(--border-color);
+  display: flex;
+  flex-wrap: wrap;
+  gap: 8px;
+}
+
+.tag {
+  background-color: var(--bg-accent);
+  color: var(--primary-color);
+  font-size: 12px;
+  font-weight: 600;
+  padding: 4px 12px;
+  border-radius: 20px;
+}
+
+/* Controls for Slider */
+.controlesSlider {
+  display: flex;
+  gap: 12px;
+  margin-top: 40px;
+  justify-content: center;
+}
+
+.boutonCtrl {
+  background: var(--bg-card);
+  border: 1px solid var(--border-color);
+  color: var(--text-dark);
+  width: 45px;
+  height: 45px;
+  border-radius: 50%;
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  box-shadow: var(--shadow-sm);
+  transition: var(--transition-fast);
+}
+
+.boutonCtrl:hover {
+  background-color: var(--primary-color);
+  color: #fff;
+  border-color: var(--primary-color);
+  transform: scale(1.05);
+}
+
+@media (max-width: 991px) {
+  .grilleProjets {
+    grid-template-columns: repeat(2, 1fr);
+  }
+}
+
+@media (max-width: 767px) {
+  .grilleProjets {
+    grid-template-columns: 1fr;
+    gap: 20px;
+  }
+  
+  .enteteProjets {
+    flex-direction: column;
+    align-items: flex-start;
+    gap: 16px;
+    margin-bottom: 25px;
+  }
+
+  .carteProjet {
+    border-radius: 16px;
+  }
+
+  .projetCorps {
+    padding: 20px;
+  }
+
+  .projetTitre {
+    font-size: 18px;
+    margin-bottom: 12px;
+  }
+
+  .projetDescription {
+    font-size: 13px;
+  }
+
+  .projetPied {
+    padding: 16px 20px;
+  }
+
+  .filtres {
+    width: 100%;
+    gap: 8px;
+  }
+
+  .boutonFiltre {
+    padding: 6px 16px;
+    font-size: 13px;
+    flex-grow: 1;
+    text-align: center;
+  }
+}
+
